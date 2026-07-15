@@ -1,0 +1,14 @@
+Simple upload steps:
+
+1. Open GitHub repository.
+2. Delete old/wrong files from repository.
+3. Open this folder: RESTAURANT_GITHUB_UPLOAD_SIMPLE
+4. Select everything inside this folder.
+5. Upload selected files/folders to GitHub.
+6. Commit changes.
+7. Redeploy on Vercel.
+
+Important:
+- Do not upload page.tsx directly in GitHub root.
+- page.tsx must be inside app folder.
+- favicon.svg, robots.txt, sitemap.xml must be inside public folder.
